@@ -121,7 +121,137 @@ footer a {
 /*                               pagInicialDocesVovo                                       */
 /* ======================================================================================= */
 
-@media screen and (max-width: 430px) and (max-height:932px) {
+
+/* ======================================================================================= */
+/*                             conhecaVovoDocesVovo.html                                   */
+/* ======================================================================================= */
+
+/*História Empresa*/
+
+.historiaEmpresa {
+    margin-top: 5dvh;
+}
+
+.historiaEmpresa img {
+    width: 120px;
+    height: 120px;
+}
+
+.historiaEmpresa h1 {
+    color: var(--of-White);
+    transform: translateY(30px);
+}
+
+.historiaEmpresa p {
+    margin-top: 3dvh;
+
+    color: var(--of-White);
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/*História Empresa*/
+
+/*Nossos Valores*/
+
+.nossosValores {
+    margin-top: 5dvh;
+}
+
+.nossosValores h1 {
+    color: var(--of-White);
+    margin-bottom: 5dvh;
+}
+
+#colValores {
+    border: 1px solid #F6F0E4;
+}
+
+.nossosValores h2 {
+    color: var(--of-White);
+    margin-bottom: 2dvh;
+}
+
+.nossosValores img {
+    margin-top: 2dvh;
+
+    width: 100px;
+    height: 100px;
+    aspect-ratio: 1/1;
+}
+
+.nossosValores p {
+    color: var(--of-White);
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/*Nossos Valores*/
+
+/*Conheça nossa estrutura*/
+
+.conhecaEstrutura {
+    margin-top: 5dvh;
+}
+
+.conhecaEstrutura img {
+    width: 120px;
+    height: 120px;
+}
+
+.conhecaEstrutura h1 {
+    color: var(--of-White);
+    transform: translateY(30px);
+}
+
+.conhecaEstrutura2 img {
+    margin-top: 5dvh;
+
+    width: 40dvh;
+    height: 40dvh;
+    aspect-ratio: 106/103;
+}
+
+.conhecaEstrutura2 p {
+    margin-top: 2.5dvh;
+
+    color: var(--of-White);
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+/*Conheça nossa estrutura*/
+
+/*Chamada Vovó*/
+
+.chamadaVovo h1 {
+    color: var(--of-White);
+    margin-bottom: 3dvh;
+}
+
+.chamadaVovo h2 {
+    color: var(--of-White);
+    margin-bottom: 3dvh;
+}
+
+.chamadaVovo h3 {
+    color: var(--of-White);
+    margin-bottom: 3dvh;
+}
+
+/*Chamada Vovó*/
+
+/* ======================================================================================= */
+/*                             conhecaVovoDocesVovo.html                                   */
+/* ======================================================================================= */
+
+@media screen and (max-width: 440px) and (max-height:956px) {
+    /* ======================================================================================= */
+    /*                               pagInicialDocesVovo                                       */
+    /* ======================================================================================= */
     .navVovo a {
         color: #000;
         font-family: "Inter", sans-serif;
@@ -210,7 +340,47 @@ footer a {
 
         padding: 0;
     }
+    /* ======================================================================================= */
+    /*                               pagInicialDocesVovo                                       */
+    /* ======================================================================================= */
 
+    /* ======================================================================================= */
+    /*                             conhecaVovoDocesVovo.html                                   */
+    /* ======================================================================================= */
+
+    .historiaEmpresa img {
+        width: 40px;
+        height: 40px;
+        aspect-ratio: 1/1;
+    }
+    .historiaEmpresa h1 {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+
+        transform: translateY(10px);
+    }
+    .conhecaEstrutura img {
+        width: 40px;
+        height: 40px;
+        aspect-ratio: 1/1;
+    }
+    .conhecaEstrutura h1 {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+
+        transform: translateY(10px);
+    }
+    .conhecaEstrutura2 img {
+    width: 10dvh;
+    height: 10dvh;
+    aspect-ratio: 106/103;
+    }
+
+    /* ======================================================================================= */
+    /*                             conhecaVovoDocesVovo.html                                   */
+    /* ======================================================================================= */
 }
 
 @media screen and (min-width: 1000px){
