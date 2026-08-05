@@ -248,6 +248,63 @@ footer a {
 /*                             conhecaVovoDocesVovo.html                                   */
 /* ======================================================================================= */
 
+/* ======================================================================================= */
+/*                               produtosDoceVovo.html                                     */
+/* ======================================================================================= */
+
+.trufas h1 {
+    text-align: center;
+    color: var(--of-White);
+    margin: 6dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+#carouselProdutos {
+    border: 2px solid var(--of-White);
+}
+
+.trufas h4 {
+    color: var(--of-White);
+    margin: 4dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+.brigadeiroDoce h1 {
+    text-align: center;
+    color: var(--of-White);
+    margin: 6dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+.brigadeiroDoce h4 {
+    color: var(--of-White);
+    margin: 4dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+.bolo h1 {
+    text-align: center;
+    color: var(--of-White);
+    margin: 6dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+.bolo h4 {
+    color: var(--of-White);
+    margin: 4dvh;
+
+    font-family: "Inter", sans-serif;
+}
+
+/* ======================================================================================= */
+/*                               produtosDoceVovo.html                                     */
+/* ======================================================================================= */
+
 @media screen and (max-width: 440px) and (max-height:956px) {
     /* ======================================================================================= */
     /*                               pagInicialDocesVovo                                       */
@@ -373,14 +430,30 @@ footer a {
         transform: translateY(10px);
     }
     .conhecaEstrutura2 img {
-    width: 10dvh;
-    height: 10dvh;
-    aspect-ratio: 106/103;
+        width: 10dvh;
+        height: 10dvh;
+        aspect-ratio: 106/103;
     }
 
     /* ======================================================================================= */
     /*                             conhecaVovoDocesVovo.html                                   */
     /* ======================================================================================= */
+
+    /* ======================================================================================= */
+    /*                               produtosDoceVovo.html                                     */
+    /* ======================================================================================= */
+
+    .trufas h4 {
+        font-size: 16px;
+        font-weight: 400;
+
+        margin: 2dvh;
+    }
+
+    /* ======================================================================================= */
+    /*                               produtosDoceVovo.html                                     */
+    /* ======================================================================================= */
+
 }
 
 @media screen and (min-width: 1000px){
