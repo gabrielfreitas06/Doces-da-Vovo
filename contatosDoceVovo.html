@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imgs/Doces_da_vovó_ SEM FUNDO.png" type="image/x-icon"> <!--Colocar img no título-->
+    <title>Contatos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> <!--Relacionamento HTML + Bootstrap-->
+    <link rel="stylesheet" href="style.css"> <!--Relacionamento HTML + CSS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!--Relacionamento HTML + Inter-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!--Relacionamento HTML + Inter-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">  <!--Relacionamento HTML + Inter-->
+
+</head>
+
+    <!--início body-->
+    <body>
+
+        <!--Início header--> <header class="navVovo">
+
+                <!--Nav Tab make bootstrap-->
+            <ul class="nav justify-content-center">
+               <!--Link Conheça a Vovó--> <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="conhecaVovoDocesVovo.html">Conheça a Vovó</a>
+                </li> <!--Link Conheça a Vovó-->
+               <!--Link Produtos--> <li class="nav-item">
+                    <a class="nav-link" href="produtosDoceVovo.html">Produtos</a>
+                </li> <!--Link Produtos-->
+               <!--Link Contatos--> <li class="nav-item">
+                    <a class="nav-link" href="contatosDoceVovo.html" style="font-weight: bold;">Contatos</a>
+                </li> <!--Link Contatos-->
+               <!--img Doces Vovó--> <li class="nav-item">
+                    <a class="nav-link" href="pagInicialDocesVovo.html">
+                        <img src="imgs/Doces_da_vovó_ SEM FUNDO.png" alt="Logo Doces da Vovó">
+                    </a>
+                </li> <!--img Doces Vovó-->
+            </ul>
+                <!--Nav Tab make bootstrap-->
+
+        </header> <!--Fim header-->
+
+        <!--Início Faça seu pedido--> <div class="facaPedido" id="contatosVovo">
+
+        <!--Grid make bootstrap-->
+        <div class="container text-center">
+            <div class="row row-cols-auto">
+               <!--Img--> <div class="col">
+                <img src="imgs/image 10.png" alt="Lista">
+               </div> <!--Img-->
+               <!--Título--> <div class="col">
+                <h3>Faça seu pedido</h3>
+               </div> <!--Título-->
+            </div>
+        </div>
+        <!--Grid make bootstrap-->
+
+        </div> <!--Fim Faça seu pedido-->
+
+        <!--Início formulário--> <div class="formulario" id="contatosVovo">
+
+           <!--Início formulário--> <form>
+
+        <!--Grid make bootstrap-->
+        <div class="container text-center">
+            <div class="row row-cols-auto">
+               <!--Img--> <div class="col">
+                <img src="imgs/image 11.png" alt="Lista">
+               </div> <!--Img-->
+               <!--Título--> <div class="col">
+                <h3>Preencha o formulário a seguir</h3>
+               </div> <!--Título-->
+            </div>
+        </div>
+        <!--Grid make bootstrap-->
+
+        <!--Container make bootstrap-->
+        <div class="container overflow-hidden">
+        
+            <!--Form make bootstrap-->
+            <!--Formulário nome--> <div class="input-group">
+            <input type="text" class="form-control" placeholder="Nome*" style="border-radius: 25px;" aria-label="Nome*" aria-describedby="visible-addon">
+            </div> <!--Formulário nome-->
+            <!--Form make bootstrap-->
+
+        </div>
+        <!--Container make bootstrap-->
+
+        <!--Container make bootstrap-->
+        <div class="container overflow-hidden">
+        
+            <!--Form make bootstrap-->
+            <!--Formulário E-mail--> <div class="mb-3">
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="E-mail*">
+            </div> <!--Formulário E-mail-->
+            <!--Form make bootstrap-->
+
+        </div>
+        <!--Container make bootstrap-->
+
+        <!--Container make bootstrap-->
+        <div class="container overflow-hidden">
+        
+            <!--Form make bootstrap-->
+            <!--Select--> <div class="mb-3">
+            <select class="form-select" aria-label="Default select example">
+            <option selected>Escolha seu pedido*</option>
+            <option value="1">Trufas de brigadeiro & chocolate</option>
+            <option value="2">Trufas de brigadeiro, chocolate & ninho</option>
+            <option value="3">Trufas de brigadeiro, chocolate, ninho, morango e baunilha</option>
+            <option value="4">Doces & Brigadeiros de festa</option>
+            <option value="5">Brigadeiros de festa</option>
+            <option value="6">Brigadeiros de festa + unidades</option>
+            <option value="7">Bolo com frutas</option>
+            <option value="8">Bolo de kitkat</option>
+            <option value="9">Bolo de chocolate & cranberry</option>
+            </select>
+            </div> <!--Formulário E-mail-->
+            <!--Select-->
+
+        </div>
+        <!--Container make bootstrap-->
+
+        <!--Container make bootstrap-->
+        <div class="container overflow-hidden">
+        
+            <!--Form make bootstrap-->
+            <!--Formulário Texto--> <div class="mb-3">
+            <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Observação sobre o pedido" rows="3"></textarea>
+            </div> <!--Formulário Texto-->
+            <!--Form make bootstrap-->
+
+        </div>
+        <!--Container make bootstrap-->
+
+        <!--Container make bootstrap-->
+        <div class="container text-center">
+        
+            <!--Form make bootstrap-->
+            <!--Enviar--> <div class="col-12" >
+            <button class="btn btn-primary" type="submit">Fazer pedido</button>
+            </div>
+            <!--Form make bootstrap-->
+
+        </div>
+        <!--Container make bootstrap-->
+
+            </form> <!--Fim formulário-->
+
+        </div> <!--Fim formulário-->
+
+        <!--Início Informações Contatos--> <div class="infoContato">
+
+            <!--Grid make bootstrap-->
+            <div class="container text-center">
+            <div class="row">
+               <!--Img celular--> <div class="col">
+                <img src="imgs/image 12.png" alt="celular">
+               </div> <!--Img celular-->
+               <!--Número--> <div class="col">
+                <h3>0800 724 4440</h3>
+                </div> <!--Número-->
+                <!--Img e-mail--> <div class="col">
+                <img src="imgs/image 13.png" alt="e-mail">
+               </div> <!--Img e-mail-->
+                <!--E-mail--> <div class="col">
+                <h3 style="transform: translatey(10px);">biscoitindonamaria@gmail.com</h3>
+                </div> <!--E-mail-->
+            </div>
+            </div>
+            <!--Grid make bootstrap-->
+
+            <!--Grid make bootstrap-->
+            <div class="container text-center">
+            <div class="row">
+               <!--Img GPS--> <div class="col">
+                <img src="imgs/image 14.png" style="transform: translatex(-55px); margin-top: 6dvh;" alt="GPS">
+               </div> <!--Img GPS-->
+               <!--Número--> <div class="col">
+                <h3 style="transform: translatex(-140px); margin-top: 6dvh;">R Endereç ua dos Tupinambás, 1500000 - Centro, Belo Horizonte - MG, 30120-070</h3>
+                </div> <!--Número-->
+            </div>
+            </div>
+            <!--Grid make bootstrap-->
+
+        </div> <!--Fim Informações Contatos-->
+
+        <!--Início footer--> <footer class="footerVovoContato">
+
+            <!--Gutters make bootstrap-->
+            <div class="container px-4 text-center">
+
+            <div class="row gx-5">
+              <!--Vovó sem fundo--> <div class="col">
+                <div class="p-3">
+                    <img src="imgs/Doces_da_vovó_ SEM FUNDO 5.png" alt="Vovó">
+                </div> <!--Vovó sem fundo-->
+                </div> <!--Vovó sem fundo-->
+                <div class="col">
+               <!--Slogan--> <div class="p-3">
+                <h2>Doces da Vovó - Tradição que aquece o coração.</h2>
+               </div>
+                </div> <!--Slogan-->
+            </div>
+
+            </div>
+            <!--Gutteres make bootstrap-->
+
+        </footer> <!--Fim footer-->
+    
+    </body>
+    <!--início body-->
+
+</html>
